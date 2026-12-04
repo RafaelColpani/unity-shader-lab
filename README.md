@@ -1,71 +1,67 @@
-<h1 align="center"> Unity Shader BRP </h1>
+# Unity Shader Lab
 
-<p align="center">
- <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=unity"/>
-    <img src="https://skillicons.dev/icons?i=cs"/>
-     <img src="https://skillicons.dev/icons?i=vscode"/>
-  </a>
-</p>
-
-<h5 align="center">
-  Creation of some shaders for 3D Game using Unity Built-in Render Pipeline (BRP)
-</h5>
-
-<p align="center">
- <img height="25" src="http://img.shields.io/static/v1?label = STATUS & message = Under %20 Development & color = yellow & style=for-the-badge"/> 
- <img height="25" src="http://img.shields.io/static/v1?label = ENGINE / PIPELINE & message = Unity %20 Built-in & color = lightgray & style=for-the-badge"/> 
-</p>
-
-<h4 align="left"> What you will find in this project: </h4>
-
-- Pixel Fire Shader
-
-https://github.com/RafaelColpani/Unity-ShaderBRP/assets/82834305/96e54ebb-1cf3-4ea2-8a34-76aea0551414
-
-- Water Effect + Ripple Shader 
-
-https://github.com/RafaelColpani/Unity-ShaderBRP/assets/82834305/97d5246f-b887-4497-9c4d-e4bc67c42c0f
-
-- Tessellation Ice Shader
-
-![iceShader](https://github.com/RafaelColpani/Unity-ShaderBRP/assets/82834305/de03c054-5a97-4da3-91f2-7c172f8bb1bb)
+![Unity](https://img.shields.io/badge/Unity-222222?logo=unity&logoColor=white)
+![Direct3D 12](https://img.shields.io/badge/C%23-68217A?&logo=csharp&logoColor=white)
+![HLSL](https://img.shields.io/badge/HLSL-68215A?&logoColor=white)
 
 
-- Dissolve Shader
+A collection of real-time shader experiments and procedural rendering techniques developed with Unity 6 and the Universal Render Pipeline (URP).
 
-https://github.com/RafaelColpani/Unity-ShaderBRP/assets/82834305/f7055771-5fd0-4fd9-91d3-70a25e14f29f
+## Overview
 
-- Illusion Shader
+This repository is a practical graphics programming lab focused on custom HLSL shaders, procedural materials, real-time effects, and mesh generation in Unity.
 
-https://github.com/RafaelColpani/Unity-ShaderBRP/assets/82834305/6799c551-a1c5-4611-a4e6-e6a1ed5bb970
+The project explores how rendering techniques can be implemented and combined through small, focused experiments.
 
-- Laser Shader
+## Features
 
-https://github.com/RafaelColpani/Unity-ShaderBRP/assets/82834305/741e1610-f0bb-474d-83e7-46cf97e0ee9d
+### Shader Development
 
-- Light Shader
+- Custom HLSL shaders for the Universal Render Pipeline.
+- URP Lit shading using the physically based rendering workflow.
+- Procedural noise for surface detail and vertex displacement.
+- Animated UV distortion and ripple effects.
+- Directional and radial vertex wave animation.
+- Procedural sparkle patterns and roughness controls.
+- Fresnel and specular effects.
 
-https://github.com/RafaelColpani/Unity-ShaderBRP/assets/82834305/88de2246-95e7-4e85-a81f-4bb37531a295
 
-- Shield Shader
+### Procedural Geometry
 
-![shieldShader](https://github.com/RafaelColpani/Unity-ShaderBRP/assets/82834305/8e7a3877-7a0c-4422-8aa8-77ecaa6523f4)
+- Runtime generation of Plane and UV Sphere meshes.
+- Configurable mesh resolution and subdivisions.
+- Generated UVs, normals, and tangents.
+- Geometry suitable for vertex displacement experiments.
 
 
-<h4 align="left"> Load project: </h4>
-<h6> Download all files in option ".zip files" and open Unity Hub, click in: </h6>
+## Shader Showcase
 
-```
-> open project
-```
+A compact gallery of shader experiments. Each entry links to its MP4 demo stored in `docs/videos/`.
 
-<h6> Extract the folder and click open </h6>
-<h6> With the project open, go to the following folder: </h6>
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <strong>Water</strong><br/>
+      <sub>Procedural ripples, UV distortion, vertex waves, and PBR lighting.</sub><br/><br/>
+      <a href="docs/videos/water.mp4">▶ Watch MP4</a><br/>
+      <sub><code>shd_Water.shader</code></sub>
+    </td>
+    <td align="center" width="33%">
+      <strong>Snow</strong><br/>
+      <sub>Procedural noise, surface displacement, roughness, and sparkle details.</sub><br/><br/>
+      <a href="docs/videos/snow.mp4">▶ Watch MP4</a><br/>
+      <sub><code>shd_Snow.shader</code></sub>
+    </td>
+  </tr>
+</table>
 
-```
-> Scenes/CG.unity
-```
+## Procedural Mesh Generator
 
-<h6> Open "CG.unity" </h6>
-<h6> Now you have access to the entire interaction environment and just press play to run the scene </h6>
+`ProceduralMeshGenerator.cs` provides a reusable component for generating mesh geometry used by the shader experiments.
+
+Supported primitives:
+
+- **Plane:** configurable width, depth, and subdivisions.
+- **UV Sphere:** configurable radius, longitude, and latitude segments.
+
+The generated subdivisions provide additional vertices for vertex displacement. This is CPU-side mesh generation, not GPU hardware tessellation.

@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: m_Water
+  m_Shader: {fileID: 4800000, guid: 2c096faa7643d5747a822b51703696d8, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 1
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _EffectTex:
+        m_Texture: {fileID: 10300, guid: 0000000000000000f000000000000000, type: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 10300, guid: 0000000000000000f000000000000000, type: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _NormalMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _RippleTex:
+        m_Texture: {fileID: 2800000, guid: be354526a575ba74e80dd906c99f6592, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _AlphaTexture: 0.685
+    - _CloseEffect: 0.1
+    - _Intensity: 7.43
+    - _Metallic: 0
+    - _NormalScale: 0.575
+    - _OpenEffect: 0.0504
+    - _RippleCloseEffect: 0.1
+    - _RippleIntensity: 5.62
+    - _RippleOpenEffect: 0.0139
+    - _RippleSpeed: 0.143
+    - _Smoothness: 0.803
+    - _VertexWaveAmplitude: 0.224
+    - _VertexWaveFrequency: 1.04
+    - _VertexWaveMode: 2
+    - _VertexWaveSpeed: 1.24
+    - _time: 0.16
+    m_Colors:
+    - _BaseColor: {r: 0.22828403, g: 0.6806298, b: 0.8490566, a: 0.3529412}
+    - _Color: {r: 0.132921, g: 0.71264315, b: 0.9716981, a: 1}
+    - _PosAnimation: {r: 0, g: 0, b: 0, a: 0}
+    - _RippleColor: {r: 1, g: 1, b: 1, a: 0}
+    - _RipplePosAnimation: {r: -0.18, g: -0.11, b: 0, a: 0}
+    - _VertexWaveDirection: {r: 0, g: 0, b: -1, a: 0}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
